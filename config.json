@@ -14,9 +14,9 @@
     },
     {
       "fields": [
-        { "key": "Languages", "value": "{{languages}}" },
+        { "key": "Languages", "value": "C++, Python, Vue, Ruby, Java" },
         { "key": "Frameworks", "value": "Nuxt, React, Rails, Flask" },
-        { "key": "IDE", "value": "VSCode" }
+        { "key": "IDE", "value": "VSCode, Zed, JetBrains" }
       ]
     },
     {
