@@ -1,4 +1,6 @@
 {
+  "image": "https://raw.githubusercontent.com/neatzzy/neatzzy/main/nerdemoji.png",
+  "coloredImage": true,
   "sections": [
     {
       "title": "{{username}}@github",
@@ -13,7 +15,7 @@
     {
       "fields": [
         { "key": "Languages", "value": "{{languages}}" },
-        { "key": "Frameworks", "value": "Nuxt, React, Rails, Flask" }
+        { "key": "Frameworks", "value": "Nuxt, React, Rails, Flask" },
         { "key": "IDE", "value": "VSCode" }
       ]
     },
